@@ -94,3 +94,7 @@ Krishna Choudhary
 ## Repository
 
 https://github.com/Byte-Maste/Spendly
+
+## Shipped APK (Free Download)
+
+https://github.com/Byte-Maste/Spendly/releases/tag/app-demo-v1.0.0
